@@ -1,11 +1,28 @@
-<div align="center">
+# Bell Sound Designer (v0.5.3)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Автономное веб-приложение для модального синтеза колоколов, сборки звонниц (до 16 колоколов), ведения локальной библиотеки акустических профилей, анализа аудиозаписей, записи с микрофона и экспорта WAV / наборов для WAV Trigger.
 
-  <h1>Built with AI Studio</h2>
+Все расчёты и хранение данных выполняются локально в браузере (Web Audio API, Web MIDI, IndexedDB, localStorage). На GitHub Pages сайт работает по HTTPS, поэтому запись с микрофона и Web MIDI доступны без дополнительной настройки.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Как опубликовать на GitHub Pages
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+После переноса репозитория на GitHub откройте **Settings → Pages** и выберите один из двух способов:
 
-</div>
+### Способ 1 — через GitHub Actions (рекомендуется)
+1. В разделе **Build and deployment → Source** выберите **GitHub Actions**.
+2. При каждом push в ветку `main` workflow `.github/workflows/deploy.yml` автоматически соберёт проект и опубликует его.
+3. Также можно запустить публикацию вручную во вкладке **Actions → Deploy to GitHub Pages → Run workflow**.
+
+### Способ 2 — напрямую из ветки (без сборки)
+Поскольку `index.html` в корне репозитория полностью автономен:
+1. В разделе **Build and deployment → Source** выберите **Deploy from a branch**.
+2. Укажите ветку `main` и папку `/ (root)`, затем нажмите **Save**.
+
+Через 1–2 минуты приложение откроется по адресу `https://<ваш-логин>.github.io/<имя-репозитория>/`.
+
+## Локальный запуск
+
+```bash
+npm install
+npm run dev
+```

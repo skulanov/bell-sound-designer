@@ -1,0 +1,6 @@
+{
+  "name": "Bell Sound Designer",
+  "description": "Модальный синтез, конструктор звонниц, библиотека акустических двойников и анализ записей колоколов.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
