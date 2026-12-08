@@ -9,9 +9,10 @@
 После переноса репозитория на GitHub откройте **Settings → Pages** и выберите один из двух способов:
 
 ### Способ 1 — через GitHub Actions (рекомендуется)
-1. В разделе **Build and deployment → Source** выберите **GitHub Actions**.
-2. При каждом push в ветку `main` workflow `.github/workflows/deploy.yml` автоматически соберёт проект и опубликует его.
-3. Также можно запустить публикацию вручную во вкладке **Actions → Deploy to GitHub Pages → Run workflow**.
+1. Убедитесь, что репозиторий публичный (на бесплатном тарифе GitHub Pages работает только для Public-репозиториев).
+2. В разделе **Build and deployment → Source** выберите **GitHub Actions**.
+3. При каждом push в ветку `main` workflow `.github/workflows/deploy.yml` напрямую опубликует автономный `index.html` без этапа сборки `npm`.
+4. Также можно запустить публикацию вручную во вкладке **Actions → Deploy to GitHub Pages → Run workflow**.
 
 ### Способ 2 — напрямую из ветки (без сборки)
 Поскольку `index.html` в корне репозитория полностью автономен:
